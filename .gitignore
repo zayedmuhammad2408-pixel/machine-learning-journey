@@ -5,3 +5,5 @@ __pycache__/
 .venv/
 venv/
 .vscode/
+# Video 05 dataset
+02-Supervised-ML/Video-05-Logistic-Regression/data/
